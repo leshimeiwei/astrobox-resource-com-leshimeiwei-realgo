@@ -1,0 +1,92 @@
+{
+  "item": {
+    "id": "com.leshimeiwei.realgo",
+    "restype": "quick_app",
+    "name": "真实围棋",
+    "description": "在腕上体验黑白对弈的乐趣。支持 9 路、13 路和 19 路棋盘，四档本地人机难度与双人同屏对战。可选择执黑、执白或随机执子，支持提子、打劫、悔棋、停一手、终局数子、自动存档和棋谱复盘。胶囊屏支持全屏棋盘平移、长按查看全局、点击局部定位与二次确认落子。写实木纹棋盘、黑白棋子和清脆落子音效，营造沉浸式弈棋体验。",
+    "preview": [
+      "media/poster1.jpg",
+      "media/poster2.jpg",
+      "media/watch5-6.gif",
+      "media/band9.gif",
+      "media/band10-11.gif",
+      "media/bandpro.gif",
+      "media/s5-41.gif",
+      "media/s5-46.gif"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "leshimeiwei",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "0.1.2",
+      "file_name": "downloads/RealGo_Watch6_0.1.2.rpk",
+      "versionCode": 3
+    },
+    "xmrw5xring": {
+      "version": "0.1.2",
+      "file_name": "downloads/RealGo_Watch6_0.1.2.rpk",
+      "versionCode": 3
+    },
+    "xmrw6": {
+      "version": "0.1.2",
+      "file_name": "downloads/RealGo_Watch6_0.1.2.rpk",
+      "versionCode": 3
+    },
+    "xmb10": {
+      "version": "0.1.2",
+      "file_name": "downloads/RealGo_Band10_11_0.1.2.rpk",
+      "versionCode": 3
+    },
+    "xmb10nfc": {
+      "version": "0.1.2",
+      "file_name": "downloads/RealGo_Band10_11_0.1.2.rpk",
+      "versionCode": 3
+    },
+    "xmb10p": {
+      "version": "0.1.2",
+      "file_name": "downloads/RealGo_BandPro_0.1.2.rpk",
+      "versionCode": 3
+    },
+    "xmb11": {
+      "version": "0.1.2",
+      "file_name": "downloads/RealGo_Band10_11_0.1.2.rpk",
+      "versionCode": 3
+    },
+    "xmb11nfc": {
+      "version": "0.1.2",
+      "file_name": "downloads/RealGo_Band10_11_0.1.2.rpk",
+      "versionCode": 3
+    },
+    "xmb9": {
+      "version": "0.1.2",
+      "file_name": "downloads/RealGo_Band9_0.1.2.rpk",
+      "versionCode": 3
+    },
+    "xmb9p": {
+      "version": "0.1.2",
+      "file_name": "downloads/RealGo_BandPro_0.1.2.rpk",
+      "versionCode": 3
+    },
+    "xmws541": {
+      "version": "0.1.2",
+      "file_name": "downloads/RealGo_Round41_0.1.2.rpk",
+      "versionCode": 3
+    },
+    "xmws5": {
+      "version": "0.1.2",
+      "file_name": "downloads/RealGo_Round46_0.1.2.rpk",
+      "versionCode": 3
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
